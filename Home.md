@@ -13,7 +13,7 @@ Some tests have be provided using the Jasmine testing framework. Additional test
 The app was tested for any inoperative functionality and corrections made. Visit *[Feature Improvements](https://github.com/KateMorton/todo_performance/wiki/Feature-Improvements)* page for details.
 
 ##### Performance
-A performance analysis was carried out on the app and compared with competing app ToDoListMe. More details can be found on the *Performance* page.
+A performance analysis was carried out on the app and compared with competing app ToDoListMe. More details can be found on the *[Performance](https://github.com/KateMorton/todo_performance/wiki/Performance)* page.
 
 
 
