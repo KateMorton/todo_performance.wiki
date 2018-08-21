@@ -7,7 +7,7 @@ ToDo is a simple listing app where to do items can be added, edited, marked as c
 The code base has been reviewed for bugs and areas of potential optimization. Visit the *[Bugs and Fixes](https://github.com/KateMorton/todo_performance/wiki/Bugs-and-Fixes)* page for more details.
 
 ##### Testing
-Some tests have be provided using the Jasmine testing framework. Additional tests have been added, visit the *tests* page for more details.
+Some tests have be provided using the Jasmine testing framework. Additional tests have been added, visit the *[Testing](https://github.com/KateMorton/todo_performance/wiki/Testing)* page for more details.
 
 ##### Feature Improvements
 The app was tested for any inoperative functionality and corrections made. Visit *[Feature Improvements](https://github.com/KateMorton/todo_performance/wiki/Feature-Improvements)* page for details.
